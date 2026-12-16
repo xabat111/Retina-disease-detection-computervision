@@ -56,7 +56,7 @@
     <line x1="0" y1="410" x2="900" y2="410" stroke="#e6ecf3" stroke-width="1"/>
     <rect x="0" y="470" width="900" height="60" fill="#f4f7fb"/>
     <rect x="0" y="470" width="6" height="60" fill="#fbbc04"/>
-    <text x="24" y="496" fill="#0f2a44" font-size="17" font-weight="700">Demo.mp4</text>
+    <text x="24" y="496" fill="#0f2a44" font-size="17" font-weight="700">GitHub Releases</text>
     <text x="24" y="516" fill="#5b6b7f" font-size="12.5">Screen recording (MP4)</text>
     <text x="429" y="496" fill="#0f2a44" font-size="17" font-weight="700">Multilabel app demo</text>
     <text x="429" y="516" fill="#5b6b7f" font-size="12.5">Recorded walkthrough of the Streamlit app</text>

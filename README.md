@@ -17,7 +17,7 @@ Deep-learning screening of retinal fundus photographs from the **RFMiD** dataset
 
 > **Not a medical device** — research code only.
 
-[Watch the multilabel app demo](Demo.mp4) (MP4).
+[Watch the multilabel app demo](https://github.com/xabat111/Retina-disease-detection-computervision/releases/download/multilabel-demo/Demo.mp4) (MP4).
 
 ## How it works
 
@@ -59,7 +59,7 @@ Full tables: [`clasificacion/docs/METRICAS_MODELOS.md`](clasificacion/docs/METRI
 
 ## Repository structure
 
-![Repository structure: clasificacion src, notebooks, results and docs for the binary task; multilabel src, scripts, app, predictions, results, paper and tests; Demo.mp4](assets/ficheros.svg)
+![Repository structure: clasificacion src, notebooks, results and docs for the binary task; multilabel src, scripts, app, predictions, results, paper and tests; demo video in GitHub Releases](assets/ficheros.svg)
 
 Each project has its own guide: [`clasificacion/README.md`](clasificacion/README.md) (with [`docs/WORKFLOW.md`](clasificacion/docs/WORKFLOW.md)) and [`multilabel/README.md`](multilabel/README.md).
 
